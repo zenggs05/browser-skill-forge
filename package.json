@@ -1,0 +1,25 @@
+{
+  "name": "browser-skill-forge",
+  "version": "0.1.0",
+  "description": "Turn browser recordings into reusable Playwright and agent skills.",
+  "type": "module",
+  "bin": {
+    "skill-forge": "./bin/skill-forge.js"
+  },
+  "scripts": {
+    "demo": "node bin/skill-forge.js export --recording examples/login-recording.json --target skill",
+    "demo:playwright": "node bin/skill-forge.js export --recording examples/login-recording.json --target playwright --out generated.spec.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "browser-automation",
+    "playwright",
+    "agent",
+    "skills",
+    "chrome-extension"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

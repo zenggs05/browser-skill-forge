@@ -1,0 +1,21 @@
+# Browser Skill Forge
+
+Browser Skill Forge records browser interactions and exports reusable automation assets.
+
+Core commands:
+
+- `node bin/skill-forge.js export --recording examples/login-recording.json --target skill`
+- `node bin/skill-forge.js export --recording examples/login-recording.json --target playwright`
+- `npm test`
+
+Important files:
+
+- `src/recording.js`: recording normalization.
+- `src/exporters.js`: Playwright, SKILL.md, and Browser Use style exports.
+- `extension/`: Chrome MV3 recorder.
+
+Use cases:
+
+- Convert manual browser workflows into agent skills.
+- Generate Playwright replay skeletons.
+- Share automation knowledge as plain JSON.

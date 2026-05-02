@@ -1,0 +1,41 @@
+{
+  "name": "Login and open billing dashboard",
+  "description": "Sign in to the demo app and open the billing dashboard.",
+  "startUrl": "https://app.example.com/login",
+  "steps": [
+    {
+      "type": "fill",
+      "role": "textbox",
+      "name": "Email",
+      "selector": "input[name=email]",
+      "value": "{{EMAIL}}"
+    },
+    {
+      "type": "fill",
+      "role": "textbox",
+      "name": "Password",
+      "selector": "input[name=password]",
+      "value": "{{PASSWORD}}"
+    },
+    {
+      "type": "click",
+      "role": "button",
+      "name": "Sign in",
+      "selector": "button[type=submit]"
+    },
+    {
+      "type": "waitForUrl",
+      "url": "https://app.example.com/dashboard"
+    },
+    {
+      "type": "click",
+      "role": "link",
+      "name": "Billing",
+      "selector": "a[href='/billing']"
+    },
+    {
+      "type": "assertText",
+      "value": "Current plan"
+    }
+  ]
+}

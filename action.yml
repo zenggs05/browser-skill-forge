@@ -1,0 +1,23 @@
+name: "Browser Skill Forge"
+description: "Export recorded browser flows into Playwright, Browser Use plans, or SKILL.md files."
+branding:
+  icon: "mouse-pointer"
+  color: "green"
+inputs:
+  recording:
+    description: "Path to recording JSON"
+    required: true
+  target:
+    description: "playwright, skill, or browser-use"
+    required: false
+    default: "skill"
+  output:
+    description: "Output path"
+    required: false
+    default: "SKILL.md"
+runs:
+  using: "composite"
+  steps:
+    - name: Export skill
+      shell: bash
+      run: node "${{ github.action_path }}/bin/skill-forge.js" export --recording "${{ inputs.recording }}" --target "${{ inputs.target }}" --out "${{ inputs.output }}"
