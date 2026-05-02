@@ -2,9 +2,9 @@
 
 ## Single Post
 
-I built Browser Skill Forge: record a browser workflow once, then export it as Playwright, Browser Use-style JSON, or an agent-friendly SKILL.md.
+I built Browser Skill Forge: record a browser workflow once, then export Playwright, Browser Use-style JSON, or an agent-friendly SKILL.md.
 
-Useful for QA paths, support dashboards, admin tools, and repeatable browser ops.
+Useful for QA paths, support dashboards, admin tools, and browser ops.
 
 Repo: https://github.com/zenggs05/browser-skill-forge
 
